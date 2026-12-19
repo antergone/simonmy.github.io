@@ -1,3 +1,58 @@
+.all-posts .archive-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) max-content;
+  gap: 1rem;
+  align-items: baseline;
+  margin: .5rem 0 .5rem 1.5rem;
+}
+
+.all-posts .archive-item-link,
+.all-categories .archive-item-link {
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+
+.all-categories .categories-card {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2.5rem 3rem;
+  margin: 2rem 1rem;
+}
+
+.all-categories .card-item-title {
+  margin: 0 0 .9rem;
+  font-size: 1.2rem;
+}
+
+.all-categories .archive-item {
+  margin: .4rem 0 .4rem 1.5rem;
+  font-size: .925rem;
+}
+
+.all-categories .more-post {
+  display: block;
+  text-align: right;
+  font-size: .875rem;
+}
+
+@media (max-width: 680px) {
+  .all-posts .archive-item {
+    margin: .85rem 0;
+    gap: .75rem;
+    font-size: .9375rem;
+  }
+
+  .all-posts .archive-item-date {
+    font-size: .85rem;
+  }
+
+  .all-categories .categories-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    margin-inline: 0;
+  }
+}
+
 article.single .content img {
   max-width: 100%;
   min-height: 1em;
